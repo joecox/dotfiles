@@ -1,0 +1,15 @@
+{
+  "worktreesDirectory": "~/worktrees",
+  "defaultThreadEnvMode": "worktree",
+  "branchNamingMode": "semantic",
+  "sourceControlWritingStyle": {
+    "mode": "conventional_commits"
+  },
+  "storageCleanup": {
+    "worktreeAfterDays": 7,
+    "worktreeSettledAfterDays": 7,
+    "worktreeOnMerge": true,
+    "worktreeOnDelete": true,
+    "worktreeUnchanged": true
+  }
+}

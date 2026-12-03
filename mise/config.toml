@@ -1,22 +1,25 @@
 [tools]
-bat = "0.26.1"
+bat = "0.27.0"
 coreutils = "0.12.0"
-delta = "0.20.1"
+delta = "0.23.0"
 doggo = "1.4.2"
 fd = "10.5.2"
-gh = "2.104.0"
-"github:alltuner/mise-completions-sync" = "0.5.20"
+gh = "2.106.0"
+"github:alltuner/mise-completions-sync" = "0.5.21"
 "github:sinelaw/fresh" = { version = "0.5.9", asset_pattern = "fresh-editor-aarch64-apple-darwin.tar.xz" }
 helix = "25.07.1"
 hexyl = "0.17.0"
 hyperfine = "2.0.0"
 jq = "1.8.2"
 "npm:typescript" = "7.1.0-beta"
-ripgrep = "15.2.0"
-rust-analyzer = "2026-11-16"
+ripgrep = "16.0.0"
+rust-analyzer = "2026-11-30"
 sd = "1.1.0"
 taplo = "0.10.0"
 xh = "0.26.3"
+
+[env]
+_.path = ["~/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS"]
 
 [settings]
 pin = true

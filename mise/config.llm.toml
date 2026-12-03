@@ -1,9 +1,16 @@
 [tools]
-node = "26"
-pi = "1.5.2"
+claude = "2.1.334"
+node = "26.14.0"
+pi = "1.7.0"
 
 [dotfile_groups.pi]
 root = "pi"
 target = "~/.pi"
 [dotfile_groups.pi.entries]
 "~/.pi/agent/settings.json/shared" = { merge = true }
+
+[dotfile_groups.t3]
+root = "t3"
+target = "~/.t3/userdata"
+[dotfile_groups.t3.entries]
+"~/.t3/userdata/settings.json/shared" = { merge = true }
